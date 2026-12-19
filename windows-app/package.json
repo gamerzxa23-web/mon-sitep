@@ -18,7 +18,7 @@
     "productName": "ZIE Lyrics",
     "directories": { "output": "dist" },
     "files": ["main.js", "preload.js", "index.html", "styles.css", "renderer.js", "assets/**/*"],
-    "win": { "target": ["nsis"], "icon": "assets/icon.ico" },
+    "win": { "target": ["nsis"] },
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
