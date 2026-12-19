@@ -4,22 +4,22 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self' blob: data:; media-src 'self' blob: file:; style-src 'self' 'unsafe-inline'; script-src 'self';">
-  <title>ZIE Lyrics</title><link rel="stylesheet" href="styles.css">
+  <title>Lyrics Studio</title><link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <aside class="sidebar">
-    <div class="brand"><div class="brand-icon">Z</div><div><b>ZIE Lyrics</b><small>STUDIO</small></div></div>
+    <div class="brand"><div class="brand-icon">L</div><div><b>Lyrics Studio</b><small>STUDIO</small></div></div>
     <div class="section-label">ESPACE DE TRAVAIL</div>
     <button class="nav active" data-view="player">▣ <span>Lecteur</span></button>
     <button class="nav" data-view="lyrics">≋ <span>Lyrics Studio</span></button>
     <button class="nav" data-view="design">✧ <span>Design Studio</span></button>
     <button class="nav" data-view="export">⇧ <span>Export Studio</span></button>
-    <div class="sidebar-bottom"><div class="avatar">Z</div><div><b>Mon espace</b><small>Stockage local</small></div></div>
+    <div class="sidebar-bottom"><div class="avatar">L</div><div><b>Mon espace</b><small>Stockage local</small></div></div>
   </aside>
   <main class="main">
     <header><div><span class="eyebrow">CRÉATION MUSICALE</span><h1 id="pageTitle">Lecteur</h1></div><div class="header-actions"><button class="btn ghost" id="openProject">Ouvrir</button><button class="btn primary" id="saveProject">Enregistrer le projet</button></div></header>
     <section class="view active" id="playerView">
-      <div class="hero-card"><div class="hero-copy"><span class="pill">TON STUDIO PERSONNEL</span><h2>Les paroles<br><span>au rythme de la musique.</span></h2><p>Importe un morceau, crée tes paroles et synchronise chaque ligne.</p><label class="btn primary file-btn">Importer un média<input id="mediaInput" type="file" accept="audio/*,video/*"></label></div><div class="disc"><div class="disc-center">ZIE</div></div></div>
+      <div class="hero-card"><div class="hero-copy"><span class="pill">TON STUDIO PERSONNEL</span><h2>Les paroles<br><span>au rythme de la musique.</span></h2><p>Importe un morceau, crée tes paroles et synchronise chaque ligne.</p><label class="btn primary file-btn">Importer un média<input id="mediaInput" type="file" accept="audio/*,video/*"></label></div><div class="disc"><div class="disc-center">LS</div></div></div>
       <div class="panel player-panel"><div class="panel-head"><div><span class="eyebrow">LECTEUR MULTIMÉDIA</span><h3 id="mediaName">Aucun média sélectionné</h3></div><span class="status">LOCAL</span></div><video id="video" controls hidden></video><audio id="audio" controls hidden></audio><div id="emptyMedia" class="empty">♫<p>Ton audio ou ta vidéo apparaîtra ici.</p></div></div>
     </section>
     <section class="view" id="lyricsView">
@@ -29,9 +29,9 @@
       <div class="panel"><span class="eyebrow">APPARENCE DES PAROLES</span><h3>Personnalise ton rendu</h3><div class="settings-grid"><label>Police<select id="font"><option>Arial</option><option>Georgia</option><option>Verdana</option><option>Trebuchet MS</option></select></label><label>Taille du texte<input id="fontSize" type="range" min="18" max="64" value="34"></label><label>Couleur du texte<input id="textColor" type="color" value="#ffffff"></label><label>Couleur d'accent<input id="accentColor" type="color" value="#a78bfa"></label></div><div class="preview" id="preview">Un aperçu de tes paroles apparaîtra ici</div><div class="emoji-row"><button class="emoji">✨</button><button class="emoji">❤️</button><button class="emoji">🔥</button><button class="emoji">🌙</button><button class="emoji">🎧</button><button class="emoji">💜</button></div></div>
     </section>
     <section class="view" id="exportView">
-      <div class="panel"><span class="eyebrow">EXPORTATION</span><h3>Exporter ta création</h3><p class="hint">Télécharge les paroles synchronisées pour les réutiliser dans tes projets.</p><div class="export-grid"><button class="export-card" id="exportLrc"><b>.LRC</b><span>Paroles avec horodatages</span></button><button class="export-card" id="exportTxt"><b>.TXT</b><span>Paroles en texte simple</span></button><button class="export-card" id="exportJson"><b>.JSON</b><span>Projet complet ZIE Lyrics</span></button></div></div>
+      <div class="panel"><span class="eyebrow">EXPORTATION</span><h3>Exporter ta création</h3><p class="hint">Télécharge les paroles synchronisées pour les réutiliser dans tes projets.</p><div class="export-grid"><button class="export-card" id="exportLrc"><b>.LRC</b><span>Paroles avec horodatages</span></button><button class="export-card" id="exportTxt"><b>.TXT</b><span>Paroles en texte simple</span></button><button class="export-card" id="exportJson"><b>.JSON</b><span>Projet complet Lyrics Studio</span></button></div></div>
     </section>
-    <footer><span>ZIE Lyrics Desktop</span><span>Vos projets restent sur votre appareil.</span></footer>
+    <footer><span>Lyrics Studio Desktop</span><span>Vos projets restent sur votre appareil.</span></footer>
   </main>
   <script src="renderer.js"></script>
 </body></html>
