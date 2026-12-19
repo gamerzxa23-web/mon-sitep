@@ -1,9 +1,9 @@
 {
-  "name": "zie-lyrics-desktop",
+  "name": "lyrics-studio-desktop",
   "version": "1.0.0",
-  "description": "ZIE Lyrics - Windows desktop application",
+  "description": "Lyrics Studio - Windows desktop application",
   "main": "main.js",
-  "author": "ZIE Lyrics",
+  "author": "Lyrics Studio",
   "license": "MIT",
   "scripts": {
     "start": "electron .",
@@ -14,8 +14,8 @@
     "electron-builder": "^26.0.12"
   },
   "build": {
-    "appId": "com.zielyrics.desktop",
-    "productName": "ZIE Lyrics",
+    "appId": "com.lyricsstudio.desktop",
+    "productName": "Lyrics Studio",
     "directories": { "output": "dist" },
     "files": ["main.js", "preload.js", "index.html", "styles.css", "renderer.js", "assets/**/*"],
     "win": { "target": ["nsis"] },
