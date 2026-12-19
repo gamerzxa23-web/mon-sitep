@@ -1,4 +1,4 @@
-# ZIE Lyrics pour Windows
+# Lyrics Studio pour Windows
 
 Application de bureau Windows construite avec Electron. Elle fonctionne hors ligne et ne dépend pas de Firebase.
 
@@ -13,7 +13,7 @@ Application de bureau Windows construite avec Electron. Elle fonctionne hors lig
 Dans PowerShell :
 `npm run dist`
 
-Le programme d'installation sera créé dans `dist/ZIE Lyrics Setup 1.0.0.exe`.
+Le programme d'installation sera créé dans `dist/Lyrics Studio Setup 1.0.0.exe`.
 
 Fonctions incluses dans cette première version Windows : import audio/vidéo, lecteur, édition de lignes de paroles, synchronisation manuelle, personnalisation typographique, export LRC/TXT/JSON et sauvegarde locale de projets JSON.
 
