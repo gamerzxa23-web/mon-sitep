@@ -1,0 +1,29 @@
+{
+  "name": "zie-lyrics-desktop",
+  "version": "1.0.0",
+  "description": "ZIE Lyrics - Windows desktop application",
+  "main": "main.js",
+  "author": "ZIE Lyrics",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.zielyrics.desktop",
+    "productName": "ZIE Lyrics",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "preload.js", "index.html", "styles.css", "renderer.js", "assets/**/*"],
+    "win": { "target": ["nsis"], "icon": "assets/icon.ico" },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  }
+}
